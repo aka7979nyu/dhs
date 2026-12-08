@@ -1,4 +1,3 @@
-
 ---
 layout: post
 title: "Assignment 3: Mapping Occupations in Sacramento in 1920 Using AI"
